@@ -1,0 +1,79 @@
+@media (max-width: 414px) {
+
+  .body {
+    flex-direction: column;
+  }
+
+  /* Sidebar tepaga chiqadi */
+  .left {
+    width: 100%;
+    box-shadow: none;
+  }
+
+  .left_butons {
+    flex-direction: row;
+    overflow-x: auto;
+  }
+
+  .let_buton,
+  .let_buton1 {
+    min-width: 120px;
+    height: 50px;
+    font-size: 14px;
+  }
+
+  /* Dashboard */
+  .dashbord {
+    width: 100%;
+  }
+
+  .dashbord_body {
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    gap: 15px;
+  }
+
+  .card1,
+  .card2,
+  .card3 {
+    width: 100%;
+    height: auto;
+  }
+
+  /* Tasks */
+  .task_faher {
+    flex-direction: column;
+  }
+
+  .Task {
+    width: 100%;
+    height: auto;
+  }
+
+  .task_div,
+  .task_div1 {
+    width: 100%;
+  }
+
+  /* Right section */
+  .right {
+    width: 100%;
+  }
+
+  .calendar {
+    width: 100%;
+  }
+
+  .div_nawe_raight {
+    width: 100%;
+    height: auto;
+  }
+
+  .div_nawe_raight_buto1,
+  .div_nawe_raight_buto2 {
+    width: 100%;
+    margin-left: 0;
+  }
+
+}
