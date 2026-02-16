@@ -562,8 +562,6 @@ body {
   .body {
     flex-direction: column;
   }
-
-  /* Sidebar tepaga chiqadi */
   .left {
     width: 100%;
     box-shadow: none;
@@ -581,7 +579,6 @@ body {
     font-size: 14px;
   }
 
-  /* Dashboard */
   .dashbord {
     width: 100%;
   }
@@ -600,7 +597,6 @@ body {
     height: auto;
   }
 
-  /* Tasks */
   .task_faher {
     flex-direction: column;
   }
@@ -615,7 +611,6 @@ body {
     width: 100%;
   }
 
-  /* Right section */
   .right {
     width: 100%;
   }
